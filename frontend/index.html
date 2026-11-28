@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="MailPilot by McOwino — email marketing and automation made simple.">
+<meta name="theme-color" content="#10243a"><title>MailPilot by McOwino</title><link rel="stylesheet" href="styles.css"></head>
+<body><div id="app">
+<aside class="sidebar"><div class="brand"><span class="brand-icon">➤</span><span>MailPilot<small>BY McOWINO</small></span></div>
+<nav id="nav"><button data-page="overview" class="active">▦ Overview</button><button data-page="campaigns">✉ Campaigns</button><button data-page="subscribers">♙ Subscribers</button><button data-page="automations">⌁ Automations</button><button data-page="reports">▥ Reports</button><button data-page="settings">⚙ Settings</button></nav>
+<div class="side-foot">Every Message. Smarter Marketing.</div></aside>
+<main class="main"><header class="topbar"><button id="menuBtn" class="mobile-menu">☰</button><div><span class="eyebrow">EMAIL MARKETING PLATFORM</span><h1 id="pageTitle">Overview</h1></div><div class="profile"><span id="userLabel">Guest</span><button id="logoutBtn" class="ghost hidden">Sign out</button></div></header>
+<section id="authView" class="auth-wrap"><div class="auth-card"><div class="brand large"><span class="brand-icon">➤</span><span>MailPilot<small>BY McOWINO</small></span></div><h2>Welcome aboard</h2><p class="muted">Sign in to manage your email marketing.</p>
+<div class="tabs"><button id="showLogin" class="selected">Sign in</button><button id="showRegister">Create account</button></div>
+<form id="authForm"><div id="nameField" class="field hidden"><label>Full name</label><input id="authName" autocomplete="name"></div><div class="field"><label>Email address</label><input id="authEmail" type="email" required autocomplete="email"></div><div class="field"><label>Password</label><input id="authPassword" type="password" required minlength="10" autocomplete="current-password"></div><button class="primary full" id="authSubmit">Sign in</button><p id="authMessage" class="message"></p></form></div></section>
+<section id="content" class="content hidden"></section></main></div><div id="toast" class="toast"></div><script src="app.js"></script></body></html>
